@@ -1,0 +1,155 @@
+################################################################################
+# PYTHON PROJECT .GITIGNORE
+# Fake News Prediction System
+################################################################################
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+*.venv
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Large Model Files
+models/saved/*.pt
+models/saved/*.pkl
+models/saved/*.h5
+*.model
+*.bin
+*.safetensors
+
+# Data Files
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.pkl
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Firebase
+.firebase/
+.firebaserc
+
+# Cursor IDE
+cursor/
+
+# Test & Debug Files (to be removed)
+test_*.py
+debug_*.py
+validate_*.py
+verify_*.py
+demo_*.py
+explain_*.py
+
+# Documentation (keep only README.md)
+*SUMMARY*.txt
+*SUMMARY*.py
+*GUIDE*.py
+*GUIDE*.md
+*INTEGRATION*.md
+*COMPLETE*.md
+STEP_*.md
+
+# Temporary Files
+*.bak
+*.backup
+tmp/
+temp/
+
+# Coverage & Testing
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+.hypothesis/
+.pytest_cache/
+.tox/
+.nox/
+
+# Type Checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# Credentials & Secrets
+credentials/
+secrets/
+api_keys/
+temp_data/
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# dataconnect generated files
+.dataconnect
