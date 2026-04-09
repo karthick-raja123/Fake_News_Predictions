@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "0": "Fake",
+    "1": "Real"
+  },
+  "ensemble": {
+    "baseline_weight": 0.35,
+    "transformer_weight": 0.40
+  },
+  "max_length": 256,
+  "batch_size": 16,
+  "mode": "final_ensemble",
+  "credibility_scoring": {
+    "enabled": true,
+    "weight": 0.15
+  },
+  "rule_based_detection": {
+    "enabled": true,
+    "weight": 0.25
+  },
+  "final_formula_original": "0.6 * BERT + 0.25 * TFIDF + 0.15 * (rules + credibility)",
+  "final_formula_fixed": "0.4 * BERT + 0.35 * TFIDF + 0.25 * (rules + credibility)",
+  "why_modified": "BERT is trained on sentiment (SST-2), not fake news. Temporary adjustment until fine-tuned on fake_news_expanded.csv"
+}

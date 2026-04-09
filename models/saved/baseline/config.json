@@ -1,0 +1,23 @@
+{
+  "tfidf": {
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "max_df": 1.0,
+    "sublinear_tf": true
+  },
+  "logistic_regression": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "random_state": 42
+  },
+  "labels": {
+    "0": "Fake",
+    "1": "Real"
+  }
+}
