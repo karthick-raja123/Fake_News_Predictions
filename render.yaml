@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: fake-news-api
+    env: docker
+    dockerfilePath: ./Dockerfile.api
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: HYBRID_ARTIFACTS_DIR
+        value: /app/models/saved/hybrid
+
+  - type: web
+    name: fake-news-dashboard
+    env: docker
+    dockerfilePath: ./Dockerfile.streamlit
+    plan: starter
+    envVars:
+      - key: HYBRID_ARTIFACTS_DIR
+        value: /app/models/saved/hybrid
